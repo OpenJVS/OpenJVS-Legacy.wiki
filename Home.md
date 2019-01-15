@@ -7,3 +7,9 @@ Linux is currently the only supported operating system that OpenJVS runs on, and
 OpenJVS is fully compatible with the Sega Naomi using a £5 RS485 USB dongle that can be purchased online. It is also compatible with other systems such as the Sega Lindbergh however this requires a more complex Arduino based board to run the _sense_ line.
 
 I am currently in big need of testers of this software for different arcade systems and controllers, so please feel free to contact me if you would like to help the project!
+
+## Getting Started
+
+Below is a list of pages you need to follow in order to use OpenJVS on your Sega Naomi.
+
+1. View the [configuration](https://github.com/bobbydilley/OpenJVS/wiki/Configuration) page first, to learn how to configure your setup
