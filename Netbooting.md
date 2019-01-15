@@ -1,0 +1,1 @@
+OpenJVS from versions 1.1 supports netbooting of roms from within the software.
