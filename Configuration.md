@@ -1,0 +1,1 @@
+Configuration of OpenJVS is done using the _global configuration_ file as well as individual _map_ files located in the openjvs directory.
