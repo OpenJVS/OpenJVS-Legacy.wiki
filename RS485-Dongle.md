@@ -1,0 +1,1 @@
+The RS485 to USB dongle can be found on many different online stores such as http://amazon.com or http://ebay.com
